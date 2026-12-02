@@ -95,3 +95,7 @@ Provide `DATABASE_URL`, `RAILS_MASTER_KEY`, the Stripe secrets, SMTP credentials
 Run `bin/kamal app exec "bin/rails db:prepare db:seed"` once, then sign in at `/session/new`.
 
 Never put Stripe keys in the database or source tree. Rotate webhook secrets and owner credentials when moving an installation.
+
+## License
+
+Released under the [MIT License](LICENSE).
